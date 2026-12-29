@@ -1,6 +1,6 @@
 # Olá, eu sou o Fellipe 👋
 
-**24 anos | Software Engineer**
+**25 anos | Tech Lead | Software Engineer**
 
 <div align="center">
 
